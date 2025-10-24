@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background-color: #f7f9fc;
+}
+p {
+  cursor: pointer;
+  margin: 12px 0;
+}
+p:hover {
+  color: #BBDEFB;
+}
